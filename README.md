@@ -140,6 +140,7 @@ gemini extensions update superpowers
 
 **Testing**
 - **test-driven-development** - RED-GREEN-REFACTOR cycle (includes testing anti-patterns reference)
+- **harness-engineering** - Build deterministic verification harnesses with evidence-first gates
 
 **Debugging**
 - **systematic-debugging** - 4-phase root cause process (includes root-cause-tracing, defense-in-depth, condition-based-waiting techniques)
